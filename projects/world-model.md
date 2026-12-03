@@ -1,0 +1,19 @@
+# World Model
+
+- **Status:** em andamento
+- **Início:** 2026-12-03
+- **Fim previsto:** 2026-12-31
+- **Objetivo:** ter um lugar único e confiável para projetos, fatos, forma de trabalhar e features.
+
+## Escopo
+
+- Dentro: estrutura do repositório, rotina de revisão, primeiros fatos.
+- Fora: automação e ferramentas além de git + Markdown.
+
+## Features
+
+- [F-001](../features/BACKLOG.md#f-001--estrutura-inicial), [F-002](../features/BACKLOG.md#f-002--primeiros-fatos), [F-003](../features/BACKLOG.md#f-003--revisão-semanal-automática).
+
+## Diário
+
+- 2026-12-03 — Estrutura inicial criada.

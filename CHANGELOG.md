@@ -1,0 +1,11 @@
+# Evolução do World Model
+
+Append-only. Uma entrada por mudança relevante de estrutura, processo ou conhecimento.
+Mais recente no topo.
+
+## 2026-12-03
+
+- Estrutura inicial: `NOW.md`, `inbox.md`, `way-of-working.md`, `knowledge/`, `projects/`,
+  `features/`, `decisions/`.
+- Decisão [0001](decisions/0001-markdown-e-git.md): Markdown e git como base.
+- Projeto [World Model](projects/world-model.md) iniciado; feature F-001 em curso.
