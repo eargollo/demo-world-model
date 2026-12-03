@@ -9,6 +9,9 @@ Contrato antes do código. OpenAPI é a fonte única.
 - `make gen-check` com diff = geração esquecida; não commite.
 - Handler só orquestra: valida entrada, chama serviço, devolve o tipo gerado.
 - Nada de RPC ad hoc, rota fora da spec, ou JSON montado à mão para resposta de sucesso.
-- Erro é JSON com `code` estável (máquina lê) e `message` legível (gente lê), no status HTTP certo.
-  `code` não muda quando a mensagem melhora.
+- Erro é `application/problem+json` ([RFC 9457](https://www.rfc-editor.org/rfc/rfc9457)): corpo com
+  `type`, `title`, `status`, `detail` e o membro extra **`code` estável** que a máquina lê. `code`
+  não muda quando o texto de `detail` melhora. Status HTTP é o do problema; `status` do corpo repete.
+- `type` aponta para URI que documenta o `code`; `title` é o nome curto do problema, estável como o
+  `code`; `detail` é a ocorrência, livre para melhorar.
 - Campo novo é opcional até existir cliente que o use; remoção obedece à mesma regra ao contrário.

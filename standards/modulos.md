@@ -2,7 +2,9 @@
 
 Um pacote por domínio em `backend/internal/<dominio>`.
 
-Hoje o `baoba` tem pacotes planos (`holdings`, `lots`, `portfolios`…); a divisão em camadas é o alvo.
+Hoje o `baoba` tem pacotes planos (`holdings`, `lots`, `portfolios`…); a divisão em camadas é o alvo
+e pacote existente migra quando uma feature passar por ele — dívida aceita na
+[ADR 0002](../decisions/0002-divida-tecnica-do-baoba.md). Pacote novo já nasce em camadas.
 
 ## Regras
 

@@ -11,5 +11,5 @@ React 19 + Tailwind 4. Next é só o shell de rotas.
 - Toda tela que busca dado tem os três estados: **carregando**, **vazio** e **erro**, com ação de
   recuperação no erro.
 - Estado vazio diz o que fazer, não só "nada aqui".
-- Erro da API mostra `message`; `code` decide o tratamento, nunca o texto.
+- Erro da API mostra `title` e `detail`; `code` decide o tratamento, nunca o texto.
 - Nada de `useEffect` para buscar: dado vem de server component, loader ou uma única camada de fetch.

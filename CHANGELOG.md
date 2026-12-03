@@ -5,6 +5,13 @@ Mais recente no topo.
 
 ## 2026-12-03
 
+- `standards/api.md` passou a exigir erro `application/problem+json` (RFC 9457) com `code` estável,
+  alinhando o standard ao `baoba`: `standards/frontend.md` consome `title`/`detail` e decide pelo
+  `code`.
+- [ADR 0002](decisions/0002-divida-tecnica-do-baoba.md) aceita como dívida datada o `^` em
+  dependência crítica do `web/package.json` e os pacotes planos sem `internal/platform`, com
+  correção "ao tocar a área"; `standards/{stack,modulos}.md` linkam a ADR.
+
 - Standards de engenharia criados em `standards/` (`README`, `stack`, `banco`, `api`, `frontend`,
   `modulos`): feature e fatia citam os standards que tocam, desvio exige ADR em `decisions/`.
 - `AGENTS.md` ganhou a regra de standards e a pasta na tabela; skills `funcionalidade`,

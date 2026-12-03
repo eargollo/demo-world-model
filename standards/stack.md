@@ -22,6 +22,8 @@ Versões fixas. Cada linha aponta o arquivo onde foi observada.
 - `backend/go.mod` sempre declara `go` **e** `toolchain`; subir versão é mudança explícita, não sobra
   de `go mod tidy`.
 - Dependência crítica no `package.json` (Next, React, React DOM, Tailwind, TypeScript) vai **sem `^` e
-  sem `~`**. O observado ainda usa `^`: a feature que tocar o arquivo fixa a versão da tabela.
+  sem `~`**. O observado ainda usa `^`: dívida aceita na
+  [ADR 0002](../decisions/0002-divida-tecnica-do-baoba.md), paga pela feature que tocar o arquivo,
+  que fixa a versão da tabela.
 - Lockfile versionado; `npm ci` é o instalador.
 - Versão nova só entra atualizando a linha desta tabela com fonte e data.
