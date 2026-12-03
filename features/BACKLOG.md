@@ -5,11 +5,7 @@ IDs nunca são reutilizados. Ao entregar, registre no [CHANGELOG](../CHANGELOG.m
 
 ## Em curso
 
-### F-001 — Estrutura inicial
-- **Status:** em curso
-- **Projeto:** [World Model](../projects/world-model.md)
-- **Por quê:** sem estrutura, nada é registrado.
-- **Pronto quando:** pastas, templates e regras publicados.
+- _(nenhuma ainda)_
 
 ## Planejadas
 
@@ -29,7 +25,11 @@ IDs nunca são reutilizados. Ao entregar, registre no [CHANGELOG](../CHANGELOG.m
 
 ## Entregues
 
-- _(nenhuma ainda)_
+### F-001 — Estrutura inicial
+- **Status:** entregue em 2026-12-03
+- **Projeto:** [World Model](../projects/world-model.md)
+- **Por quê:** sem estrutura, nada é registrado.
+- **Entregue:** pastas, templates e regras publicados em https://github.com/eargollo/demo-world-model
 
 ## Descartadas
 

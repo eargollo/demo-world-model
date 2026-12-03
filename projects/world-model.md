@@ -17,3 +17,4 @@
 ## Diário
 
 - 2026-12-03 — Estrutura inicial criada.
+- 2026-12-03 — Repositório publicado; F-001 entregue. Próximo passo: F-002 (primeiros fatos com fonte).

@@ -5,6 +5,8 @@ Mais recente no topo.
 
 ## 2026-12-03
 
+- Repositório publicado em https://github.com/eargollo/demo-world-model (público, por ser uma demo).
+- Feature F-001 entregue.
 - Estrutura inicial: `NOW.md`, `inbox.md`, `way-of-working.md`, `knowledge/`, `projects/`,
   `features/`, `decisions/`.
 - Decisão [0001](decisions/0001-markdown-e-git.md): Markdown e git como base.
