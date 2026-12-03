@@ -5,6 +5,20 @@ Mais recente no topo.
 
 ## 2026-12-03
 
+- Rodada de fechamento das falhas da auditoria `959ba16`: promoção de temas passa a exigir
+  confirmação do dono, na revisão semanal, com o rascunho morando em `knowledge/` com
+  `Status: proposto`; terceira decisão pendente registrada no `NOW.md`; `~~superação~~` nos números
+  que `a2ad497` e a auditoria trocaram; `CHANGELOG.md` recebeu a entrada que faltava de `a2ad497`;
+  fonte única de toolchain (`stack.md` linka `ambiente-local.md`) e do PDF de `~/Documents/Futebola`
+  (`dados-financeiros.md` e `projects/futebola.md` linkam `produtos.md`); inferência de
+  `rotina.md` com base explícita; `knowledge/world-model.md` ganhou `## Inferências` e
+  `## Superados`; objetivos de `projects/{baoba,futebola,laura}` ganharam base, "ABNT" saiu de
+  `laura`; `inbox.md`, `README.md`, `NOW.md` e `features/BACKLOG.md` acertados (ordem de leitura,
+  `_(vazio)_` abaixo de `## Triados`, F-002 só `entregue`).
+- `a2ad497` — fatos voláteis atualizados sem registro no changelog: `repositorio.md` 5→6 commits e
+  18→24 arquivos versionados; `ambiente-local.md` 120→118 GiB livres e enumeração de `~/src`
+  reescrita (42 = 34 em `eargollo` + 8 de primeiro nível); `dados-financeiros.md` deixou de dizer
+  que os 24 arquivos estão em `raw/`; `produtos.md` deixou de atribuir PDFs a `~/Documents/Baoba`.
 - Auditoria do world model: fatos voláteis remedidos e corrigidos (ver abaixo), link de
   `knowledge/README.md` e âncoras conferidos, nenhum quebrado. Os valores antigos foram
   substituídos no lugar, sem `~~`: `repositorio.md` 5→6 commits; `ambiente-local.md` 120→118 GiB

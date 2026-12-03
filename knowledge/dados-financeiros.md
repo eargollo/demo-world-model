@@ -4,8 +4,8 @@ _Atualizado em 2026-12-03_
 
 Status: **proposto** em 2026-12-03 — aguardando confirmação do dono.
 
-Só nomes, formatos e contagens; nenhum valor foi aberto. O que é o produto desses dados está em
-[produtos.md](produtos.md#fatos).
+Só nomes, formatos e contagens; nenhum valor foi aberto. O que é o produto desses dados — e o PDF
+de `~/Documents/Futebola` — está em [produtos.md](produtos.md#fatos).
 
 ## Fatos
 
@@ -21,8 +21,6 @@ Só nomes, formatos e contagens; nenhum valor foi aberto. O que é o produto des
   2026-10-12; o nome indica exportação do provedor Plaid. Fonte: `ls -l raw/`, 2026-12-03.
 - **Fato** — O exportador Plaid aparece na documentação do `baoba` como provedor primário nos
   EUA. Fonte: `~/src/eargollo/baoba/docs/providers/README.md`, 2026-12-03.
-- **Fato** — Há um segundo acervo de futebol fora de repositório: `~/Documents/Futebola` com o
-  PDF `Weights after Round 1 2026.pdf`. Fonte: `ls -la`, 2026-12-03.
 
 ## Inferências
 

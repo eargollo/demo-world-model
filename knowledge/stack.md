@@ -22,9 +22,8 @@ Contagens de arquivo por extensão, medidas em 2026-12-03 com `find … | wc -l`
   antes de cada commit. Fonte: `find`/`wc -l`, `ls .github/workflows`, `CLAUDE.md`, 2026-12-03.
 - **Fato** — `~/src/get-bb/bb` é monorepo pnpm (`pnpm-workspace.yaml`) em TypeScript, com
   `apps/`, `packages/`, `plugins/`. Fonte: `ls`, 2026-12-03.
-- **Fato** — Toolchain instalado: Go 1.27.1, Node v26.8.1, Python 3.14.7, Docker 29.3.1,
-  git 2.55.0. Fonte: `go version`, `node --version`, `python3 --version`, `docker --version`,
-  `git --version`, 2026-12-03.
+- **Fato** — Toolchain instalado (Go, Node, Python, Docker, git), com versões e comandos de
+  medição em [ambiente-local.md](ambiente-local.md#fatos).
 - **Fato** — `~/src` tem 4 dumps `.sql.gz`: `futebola-20260710.sql.gz` (166 MB), `umami-…`
   (57 KB), `vikunja-…` (126 KB) e `postgres-…` (442 B), todos de 2026-07-10. Fonte: `ls -l`, 2026-12-03.
 

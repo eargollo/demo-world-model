@@ -1,7 +1,8 @@
 # Conhecimento consolidado
 
-Um arquivo por tema. Só entra aqui o que foi confirmado. Copie [_template.md](_template.md) para
-começar um tema.
+Um arquivo por tema. Temas escritos como proposta ficam aqui com `Status: proposto` até o dono
+confirmar; nada é promovido sem essa confirmação. Copie [_template.md](_template.md) para começar
+um tema.
 
 ## Tipos de afirmação
 
@@ -24,4 +25,4 @@ Sobre este sistema:
 - [repositorio.md](repositorio.md) — estado do repositório publicado.
 - [rotina.md](rotina.md) — como o trabalho é organizado no dia a dia.
 
-Os temas acima são propostas até o dono confirmar; nenhum foi promovido.
+Quem confirma é o dono, na revisão semanal; até lá o tema não conta como fato consolidado.

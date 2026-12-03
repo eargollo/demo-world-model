@@ -14,12 +14,15 @@ Status: **proposto** em 2026-12-03 — aguardando confirmação do dono.
 - **Fato** — O prefixo do Homebrew é `/opt/homebrew`. Fonte: `brew --prefix`, 2026-12-03.
 - **Fato** — Versões instaladas: Go 1.27.1, Node v26.8.1, Python 3.14.7, Docker 29.3.1.
   Fonte: `go version`, `node --version`, `python3 --version`, `docker --version`, 2026-12-03.
-- **Fato** — O contêiner do volume raiz tem 460 GiB, com 13 GiB usados e 118 GiB livres; os valores
-  de `df` não somam ao tamanho total. Fonte: `df -h /`, 2026-12-03.
+- **Fato** — O contêiner do volume raiz tem 460 GiB, com 13 GiB usados e 118 GiB livres (~~120 GiB
+  livres~~ — superado por [medição atual](ambiente-local.md#fatos) em 2026-12-03); os valores de
+  `df` não somam ao tamanho total. Fonte: `df -h /`, 2026-12-03.
 - **Fato** — `~/src` ocupa 18 GB e contém 42 repositórios git em até três níveis de profundidade,
-  incluindo os próprios forks e clones: 34 dentro de `~/src/eargollo` e 8 de primeiro nível
-  (`WillFr`, `environment`, `get-bb`, `hybridgroup`, `learn-tailwind`, `powerline`, `smokeping`,
-  `tmp`). Fonte: `du -sh`, `find ~/src -maxdepth 3 -name .git -type d`, 2026-12-03.
+  incluindo os próprios forks e clones: 40 dentro de `~/src/eargollo` e 2 de primeiro nível
+  (`learn-tailwind`, `smokeping`) (~~enumerava 40 no total: 34 em `eargollo` e 8 de primeiro nível
+  — `WillFr`, `environment`, `get-bb`, `hybridgroup`, `learn-tailwind`, `powerline`, `smokeping`,
+  `tmp`~~ — superado por [medição atual](ambiente-local.md#fatos) em 2026-12-03). Fonte: `du -sh`,
+  `find ~/src -maxdepth 3 -name .git -type d`, 2026-12-03.
 - **Fato** — Há um gitignore global em `~/.config/git/ignore` com `**/.claude/settings.local.json`
   e `**/.claude/.cc-writes/`. No repositório local, o `futebola` ignora `.claude/*` (exceto
   `.claude/skills/`); o `baoba` versiona `.claude/agents/`. Fonte: `cat ~/.config/git/ignore`,

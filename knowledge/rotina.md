@@ -26,7 +26,8 @@ Onde o trabalho acontece de fato: [produtos.md](produtos.md).
 ## Inferências
 
 - **Inferência** — O gargalo do processo é a revisão semanal: se ela não acontece, o inbox
-  cresce e o `NOW.md` fica velho.
+  cresce e o `NOW.md` fica velho. Com base: o fato das quatro etapas da revisão semanal — são
+  exatamente elas que esvaziam o inbox, atualizam status e reescrevem o `NOW.md`.
 
 ## Hipóteses
 

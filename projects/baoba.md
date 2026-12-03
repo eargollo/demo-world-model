@@ -3,7 +3,8 @@
 - **Status:** em andamento
 - **Início:** 2026-07-20 (primeiro commit: "Investigation phase: bank connectivity research")
 - **Fim previsto:** aberto
-- **Objetivo:** provável — transformar a investigação de conectividade bancária em um app de finanças pessoais somente leitura, multi-moeda, a partir das metas em `docs/goals/`.
+- **Objetivo:** provável — inferido das metas em `docs/goals/` do repositório, ver
+  [produtos.md](../knowledge/produtos.md#fatos): transformar a investigação de conectividade bancária em um app de finanças pessoais somente leitura, multi-moeda.
 
 ## Escopo
 

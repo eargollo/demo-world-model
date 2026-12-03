@@ -3,7 +3,9 @@
 - **Status:** em andamento
 - **Início:** 2026-03-13 (primeiro commit: "Initial commit: Go backend, iOS app, and CI pipeline")
 - **Fim previsto:** aberto
-- **Objetivo:** provável — publicar dados de futebol (tabelas, probabilidades e classificação) em backend, web e app iOS, com releases tagueadas.
+- **Objetivo:** provável — inferido de `RELEASE_PLAN.md`, das tags e de `ios/Futebola.xcodeproj`, ver
+  [produtos.md](../knowledge/produtos.md#fatos): publicar dados de futebol (tabelas, probabilidades
+  e classificação) em backend, web e app iOS, com releases tagueadas.
 
 ## Escopo
 

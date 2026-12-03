@@ -4,7 +4,7 @@ _Atualizado em 2026-12-03_
 
 ## Foco da semana
 
-- Destravar as duas decisões pendentes, para que `baoba` e `futebola` tenham próxima entrega
+- Destravar as decisões pendentes, para que `baoba` e `futebola` tenham próxima entrega
   definida.
 - Fechar o acabamento do world model: fonte única, links internos e painéis coerentes.
 
@@ -15,11 +15,11 @@ _Atualizado em 2026-12-03_
 | [baoba](projects/baoba.md) | em andamento | Confirmar qual meta de `docs/goals/` está em execução hoje e registrá-la como primeira feature |
 | [futebola](projects/futebola.md) | em andamento | Confirmar se a frente está em manutenção e qual release está aberta |
 | [laura](projects/laura.md) | em andamento | Confirmar a data de entrega e qual `.docx` é a versão corrente |
-| [World Model](projects/world-model.md) | em andamento | Obter a confirmação dos fatos propostos em `knowledge/` (F-002) para então planejar a F-003 |
+| [World Model](projects/world-model.md) | em andamento | Obter a confirmação dos temas propostos em `knowledge/` — a F-002 já está entregue, falta só isso |
 
 ## Bloqueios
 
-- Nenhum bloqueio externo. O que trava as próximas entregas são as duas decisões abaixo.
+- Nenhum bloqueio externo. O que trava as próximas entregas são as decisões abaixo.
 
 ## Decisões pendentes
 
@@ -27,6 +27,9 @@ _Atualizado em 2026-12-03_
   feature definida.
 - O `futebola` está em manutenção ou em construção? Sem essa resposta o projeto fica sem próxima
   entrega definida.
+- Quais temas propostos de `knowledge/` (`produtos`, `stack`, `dados-financeiros`,
+  `ambiente-local`, `repositorio`, `rotina`, `world-model`) o dono confirma? Até a confirmação na
+  revisão semanal eles não contam como fato consolidado.
 
 ## Próxima revisão
 

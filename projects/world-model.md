@@ -25,5 +25,6 @@
 
 ## Próximo passo
 
-- Obter do dono a confirmação dos temas propostos em `knowledge/` (pendência da F-002) antes de
-  planejar a [F-003](../features/BACKLOG.md#f-003--revisão-semanal-automática).
+- Obter do dono a confirmação dos temas propostos em `knowledge/` na revisão semanal (a F-002 já
+  está entregue; o que falta é a promoção) antes de planejar a
+  [F-003](../features/BACKLOG.md#f-003--revisão-semanal-automática).

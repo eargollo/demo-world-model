@@ -3,7 +3,10 @@
 - **Status:** em andamento
 - **Início:** 2026-11-06 (data do PDF de origem)
 - **Fim previsto:** aberto
-- **Objetivo:** provável — concluir e formatar a W-Seminararbeit (trabalho escolar em alemão) sobre "Advertising the American Dream", com referências em ABNT/Harvard e importação Zotero.
+- **Objetivo:** provável — inferido dos arquivos em `~/Documents/Projects/laura`, ver
+  [produtos.md](../knowledge/produtos.md#fatos): concluir e formatar a W-Seminararbeit (trabalho
+  escolar em alemão) sobre "Advertising the American Dream", em Harvard (sugerido pelo arquivo
+  `… - Harvard.docx`) e com importação Zotero.
 
 ## Escopo
 
