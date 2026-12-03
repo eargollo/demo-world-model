@@ -11,7 +11,8 @@ Status: **proposto** em 2026-12-03 — aguardando confirmação do dono.
 - **Fato** — O remoto `origin` é `https://github.com/eargollo/demo-world-model.git`.
   Fonte: `git remote -v`, 2026-12-03.
 - **Fato** — O conteúdo tem 18 arquivos versionados. Fonte: `git ls-files | wc -l`, 2026-12-03.
-- **Fato** — O `.gitignore` exclui `.DS_Store` e `.claude/`. Fonte: [.gitignore](../.gitignore).
+- **Fato** — O `.gitignore` exclui `.DS_Store` e `.claude/`. Fonte:
+  [.gitignore](../.gitignore), 2026-12-03.
 
 ## Inferências
 

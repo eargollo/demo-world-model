@@ -5,6 +5,12 @@ Mais recente no topo.
 
 ## 2026-12-03
 
+- F-002 movida para "Entregues"; `NOW.md` reescrito com os quatro projetos e as duas decisões
+  pendentes (qual meta do `baoba` está ativa; se o `futebola` está em manutenção).
+- `projects/{baoba,futebola,laura}` deixaram de repetir contagens de `knowledge/`: os números
+  ficam em `stack.md` e `produtos.md`, no projeto só o link e o que é específico.
+- `README.md` inclui `projects/` na ordem de leitura.
+- Fontes de `Fato` datadas em `knowledge/repositorio.md` e `knowledge/rotina.md`.
 - F-002 entregue: `knowledge/` ganhou `produtos`, `stack` e `dados-financeiros`, e
   `ambiente-local` foi ampliado com medições — todos propostos, com fonte datada.
 - Projetos reais abertos: `baoba`, `futebola` e `laura`.

@@ -12,11 +12,13 @@
 
 ## Evidência
 
-- 14.464 `.go`, 3.017 `.tsx`, 1.509 `.sql`, 4 workflows de CI (ver [stack.md](../knowledge/stack.md)).
-- `README.md` declara "investigation phase"; 6 provedores avaliados e Plaid como primário nos EUA.
-- 1.412 commits desde 2026-10-01, 413 branches e 105 worktrees.
-- Exportações financeiras manuais em `~/Documents/Baoba` (ver [dados-financeiros.md](../knowledge/dados-financeiros.md)).
-- Fonte de todas as contagens: leitura local em 2026-12-03.
+- `README.md` declara "investigation phase"; provedores avaliados e Plaid como primário nos EUA
+  (ver [produtos.md](../knowledge/produtos.md#fatos)).
+- Volume de arquivos, linguagens e CI: [stack.md](../knowledge/stack.md#fatos).
+- Commits, branches e worktrees: [produtos.md](../knowledge/produtos.md#fatos).
+- Exportações financeiras manuais em `~/Documents/Baoba`:
+  [dados-financeiros.md](../knowledge/dados-financeiros.md#fatos).
+- Fonte: leitura local em 2026-12-03.
 
 ## Features
 

@@ -12,11 +12,12 @@
 
 ## Evidência
 
-- 396 `.go`, 86 `.tsx`, 86 `.swift`; 2 workflows de CI (ver [stack.md](../knowledge/stack.md)).
 - `RELEASE_PLAN.md` para a v1.0, 171 tags anotadas (última `v0.94.0`) e `ios/Futebola.xcodeproj`.
-- 5 commits desde 2026-10-01, 518 branches e 39 diretórios em `.worktrees/`.
-- `~/Documents/Futebola/Weights after Round 1 2026.pdf` (5 páginas, 2026-02-03).
-- Fonte de todas as contagens: leitura local em 2026-12-03.
+- Volume de arquivos, linguagens e CI: [stack.md](../knowledge/stack.md#fatos).
+- Commits, branches e worktrees: [produtos.md](../knowledge/produtos.md#fatos).
+- PDF `Weights after Round 1 2026.pdf` em `~/Documents/Futebola`:
+  [produtos.md](../knowledge/produtos.md#fatos).
+- Fonte: leitura local em 2026-12-03.
 
 ## Features
 

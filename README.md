@@ -8,9 +8,10 @@ Texto puro em Markdown, versionado em git. Legível por gente e por agentes.
 ## Comece por aqui
 
 1. [NOW.md](NOW.md) — o painel: foco atual e projetos em andamento.
-2. [way-of-working.md](way-of-working.md) — como trabalhamos.
-3. [knowledge/](knowledge/) — conhecimento consolidado (fatos).
-4. [AGENTS.md](AGENTS.md) — regras para agentes que leem ou editam este repositório.
+2. [projects/](projects/) — um arquivo por projeto, com escopo, evidência e próximo passo.
+3. [way-of-working.md](way-of-working.md) — como trabalhamos.
+4. [knowledge/](knowledge/) — conhecimento consolidado (fatos).
+5. [AGENTS.md](AGENTS.md) — regras para agentes que leem ou editam este repositório.
 
 ## Estrutura
 

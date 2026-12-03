@@ -22,3 +22,8 @@
   `futebola` e `laura` abertos; inbox triado.
 - 2026-12-03 — F-002 em curso: criados os temas `ambiente-local`, `repositorio` e `rotina` em
   `knowledge/`, todos marcados como propostos até confirmação do dono.
+
+## Próximo passo
+
+- Obter do dono a confirmação dos temas propostos em `knowledge/` (pendência da F-002) antes de
+  planejar a [F-003](../features/BACKLOG.md#f-003--revisão-semanal-automática).

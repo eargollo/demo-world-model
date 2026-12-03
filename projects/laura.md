@@ -12,9 +12,10 @@
 
 ## Evidência
 
-- 6 arquivos em `~/Documents/Projects/laura`, de 2026-11-06 a 2026-11-08: 3 `.docx`
-  (`W-Seminararbeit, Laura Görmer-R..docx`, `… - Harvard.docx`, `W-Seminararbeit.v8.docx`),
-  2 `.pdf` (o texto de origem e uma versão do trabalho) e 1 `.ris` de importação Zotero.
+- Arquivos em `~/Documents/Projects/laura`, com contagem e datas em
+  [produtos.md](../knowledge/produtos.md#fatos): `W-Seminararbeit, Laura Görmer-R..docx`,
+  `… - Harvard.docx`, `W-Seminararbeit.v8.docx`, o PDF de origem, uma versão do trabalho em `.pdf`
+  e um `.ris` de importação Zotero.
 - Pasta `.claude/` presente; não versionada.
 - Fonte: `ls -la`, `head` do `.ris`, 2026-12-03.
 
