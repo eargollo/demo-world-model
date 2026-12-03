@@ -24,6 +24,11 @@ Contagens de arquivo por extensão, medidas em 2026-12-03 com `find … | wc -l`
   `apps/`, `packages/`, `plugins/`. Fonte: `ls`, 2026-12-03.
 - **Fato** — Toolchain instalado (Go, Node, Python, Docker, git), com versões e comandos de
   medição em [ambiente-local.md](ambiente-local.md#fatos).
+- **Fato** — Versões fixas medidas em 2026-12-03 no `baoba`, com arquivo-fonte: `go 1.26.0` e
+  `toolchain go1.27.4` (`backend/go.mod:3,5`); Postgres `18-alpine` na porta `5437`
+  (`docker-compose.yml:5,11`); `oapi-codegen v2.8.0` (`backend/go.mod:29,49`); Next `16.4.6`,
+  React `19.3.1`, Tailwind `4.3.4` e TypeScript `7.0.2` (`web/package.json`). Decisão vigente que
+  fixa essas versões: [standards/stack.md](../standards/stack.md).
 - **Fato** — `~/src` tem 4 dumps `.sql.gz`: `futebola-20260710.sql.gz` (166 MB), `umami-…`
   (57 KB), `vikunja-…` (126 KB) e `postgres-…` (442 B), todos de 2026-07-10. Fonte: `ls -l`, 2026-12-03.
 

@@ -5,6 +5,12 @@ Mais recente no topo.
 
 ## 2026-12-03
 
+- Standards de engenharia criados em `standards/` (`README`, `stack`, `banco`, `api`, `frontend`,
+  `modulos`): feature e fatia citam os standards que tocam, desvio exige ADR em `decisions/`.
+- `AGENTS.md` ganhou a regra de standards e a pasta na tabela; skills `funcionalidade`,
+  `fatiar-feature` e `leader` passaram a exigir a citação e a reprovar desvio sem ADR.
+- `knowledge/stack.md` recebeu as versões fixas medidas, com arquivo-fonte, e linka
+  `standards/stack.md` como decisão vigente.
 - Rodada de fechamento das falhas da auditoria `959ba16`: promoção de temas passa a exigir
   confirmação do dono, na revisão semanal, com o rascunho morando em `knowledge/` com
   `Status: proposto`; terceira decisão pendente registrada no `NOW.md`; `~~superação~~` nos números

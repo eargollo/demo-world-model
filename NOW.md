@@ -8,6 +8,11 @@ _Atualizado em 2026-12-03_
   definida.
 - Fechar o acabamento do world model: fonte única, links internos e painéis coerentes.
 
+## Standards
+
+- [`standards/`](standards/) existe: toda feature e fatia cita os standards que toca; desvio exige
+  ADR em `decisions/`.
+
 ## Projetos ativos
 
 | Projeto | Status | Próximo passo |
