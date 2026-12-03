@@ -9,5 +9,4 @@ _Atualizado em 2026-12-03_
 
 ## Hipóteses
 
-- **Hipótese** — Uma revisão semanal de 30 minutos basta para manter o inbox vazio.
-  Como testar: medir por 4 semanas quantos itens sobram no inbox após a revisão.
+- Ver [rotina.md](rotina.md#hipóteses) — a hipótese sobre duração da revisão semanal vive lá.

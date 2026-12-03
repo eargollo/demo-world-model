@@ -12,3 +12,6 @@ confirmado. Copie [_template.md](_template.md) para começar um tema.
 ## Temas
 
 - [world-model.md](world-model.md) — o que sabemos sobre este próprio sistema.
+- [ambiente-local.md](ambiente-local.md) — máquina e ferramentas de trabalho.
+- [repositorio.md](repositorio.md) — estado do repositório publicado.
+- [rotina.md](rotina.md) — como o trabalho é organizado no dia a dia.

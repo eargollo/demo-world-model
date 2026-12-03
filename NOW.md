@@ -10,7 +10,7 @@ _Atualizado em 2026-12-03_
 
 | Projeto | Status | Próximo passo |
 |---|---|---|
-| [World Model](projects/world-model.md) | em andamento | Preencher `knowledge/` com os primeiros fatos |
+| [World Model](projects/world-model.md) | em andamento | Confirmar os fatos propostos em `knowledge/` (F-002) |
 
 ## Bloqueios
 

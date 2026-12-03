@@ -5,15 +5,17 @@ IDs nunca são reutilizados. Ao entregar, registre no [CHANGELOG](../CHANGELOG.m
 
 ## Em curso
 
-- _(nenhuma ainda)_
-
-## Planejadas
-
 ### F-002 — Primeiros fatos
-- **Status:** planejada
+- **Status:** em curso
 - **Projeto:** [World Model](../projects/world-model.md)
 - **Por quê:** o modelo só tem valor com conteúdo real.
 - **Pronto quando:** ao menos 3 temas em `knowledge/` com fatos e fontes.
+- **Feito até aqui:** 3 temas criados com fatos e fontes (`ambiente-local`, `repositorio`,
+  `rotina`), marcados como propostos até a confirmação do dono.
+
+## Planejadas
+
+- _(nenhuma ainda)_
 
 ## Propostas
 
