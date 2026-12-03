@@ -6,12 +6,12 @@ IDs nunca são reutilizados. Ao entregar, registre no [CHANGELOG](../CHANGELOG.m
 ## Em curso
 
 ### F-002 — Primeiros fatos
-- **Status:** em curso
+- **Status:** entregue em 2026-12-03 (temas propostos, aguardando confirmação do dono)
 - **Projeto:** [World Model](../projects/world-model.md)
 - **Por quê:** o modelo só tem valor com conteúdo real.
 - **Pronto quando:** ao menos 3 temas em `knowledge/` com fatos e fontes.
-- **Feito até aqui:** 3 temas criados com fatos e fontes (`ambiente-local`, `repositorio`,
-  `rotina`), marcados como propostos até a confirmação do dono.
+- **Entregue:** temas `produtos`, `stack`, `dados-financeiros` e `ambiente-local` ampliado, com
+  fonte e data; projetos `baoba`, `futebola` e `laura` abertos. Inbox triado.
 
 ## Planejadas
 
@@ -35,4 +35,9 @@ IDs nunca são reutilizados. Ao entregar, registre no [CHANGELOG](../CHANGELOG.m
 
 ## Descartadas
 
-- _(nenhuma ainda)_
+### F-004 — Visão por cliente em knowledge/
+- **Status:** descartada em 2026-12-03
+- **Projeto:** [World Model](../projects/world-model.md)
+- **Por quê:** era o item de exemplo do inbox.
+- **Motivo:** o acervo real tem frentes de produto (repositórios), não clientes cadastrados. A
+  visão equivalente ficou em [knowledge/produtos.md](../knowledge/produtos.md) e em `projects/`.

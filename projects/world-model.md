@@ -18,5 +18,7 @@
 
 - 2026-12-03 — Estrutura inicial criada.
 - 2026-12-03 — Repositório publicado; F-001 entregue. Próximo passo: F-002 (primeiros fatos com fonte).
+- 2026-12-03 — F-002 entregue: fatos reais com fonte em `knowledge/` e projetos `baoba`,
+  `futebola` e `laura` abertos; inbox triado.
 - 2026-12-03 — F-002 em curso: criados os temas `ambiente-local`, `repositorio` e `rotina` em
   `knowledge/`, todos marcados como propostos até confirmação do dono.

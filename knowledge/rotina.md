@@ -18,6 +18,8 @@ commit `c517938` em 2026-12-03.
 - **Fato** — Decisão em ADR é exigida para escolha difícil de reverter ou que precise ser
   explicada daqui a seis meses.
 
+Onde o trabalho acontece de fato: [produtos.md](produtos.md).
+
 ## Inferências
 
 - **Inferência** — O gargalo do processo é a revisão semanal: se ela não acontece, o inbox
