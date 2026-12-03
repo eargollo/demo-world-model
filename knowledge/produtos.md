@@ -42,9 +42,9 @@ Inventário do que existe em disco, medido em 2026-12-03. Linguagens e ferrament
   (commits, branches e worktrees). Com base: os dois primeiros fatos.
 - **Inferência** — O `futebola` está em ritmo menor que o `baoba`: 5 contra 1.412 commits no
   mesmo recorte, e último commit 3 semanas mais antigo. Com base: os mesmos dois fatos.
-- **Inferência** — Os PDFs em `~/Documents/Baoba` e `~/Documents/Futebola` são insumos, não
-  produtos: ficam fora de qualquer repositório e não têm versionamento. Com base: os fatos de
-  `Documents`.
+- **Inferência** — As exportações de `~/Documents/Baoba` e o PDF em `~/Documents/Futebola` são
+  insumos, não produtos: ficam fora de qualquer repositório e não têm versionamento. Com base: os
+  fatos de `Documents`.
 
 ## Hipóteses
 

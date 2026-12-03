@@ -9,8 +9,8 @@ Só nomes, formatos e contagens; nenhum valor foi aberto. O que é o produto des
 
 ## Fatos
 
-- **Fato** — `~/Documents/Baoba` tem 24 arquivos: 22 `.csv`, 1 `.json` e 1 `.DS_Store`, todos
-  em uma pasta `raw/` na raiz. Fonte: `find . -type f`, 2026-12-03.
+- **Fato** — `~/Documents/Baoba` tem 24 arquivos: 22 `.csv`, 1 `.json` e 1 `.DS_Store`; os CSV e o
+  `.DS_Store` ficam na raiz da pasta, o JSON fica em `raw/`. Fonte: `find . -type f`, 2026-12-03.
 - **Fato** — 19 desses CSV seguem o padrão `<TICKER>-Lot-Details.csv`, um por ativo: `BND`,
   `COIN`, `HPQ`, `NU`, `SCHB`, `SCHF`, `SCHH`, `SCHX`, `SCHZ`, `SHOP`, `VEA`, `VEU`, `VNQ`, `VO`,
   `VOO`, `VTEB`, `VTI`, `VXUS`, `VYM`. Fonte: `ls *-Lot-Details.csv`, 2026-12-03.

@@ -5,6 +5,12 @@ Mais recente no topo.
 
 ## 2026-12-03
 
+- Auditoria do world model: fatos voláteis remedidos e corrigidos (ver abaixo), link de
+  `knowledge/README.md` e âncoras conferidos, nenhum quebrado. Os valores antigos foram
+  substituídos no lugar, sem `~~`: `repositorio.md` 5→6 commits; `ambiente-local.md` 120→118 GiB
+  livres e enumeração de `~/src` reescrita (42 repositórios = 34 em `eargollo` + 8 de primeiro
+  nível); `dados-financeiros.md` deixou de dizer que os 24 arquivos estão em `raw/`;
+  `produtos.md` deixou de atribuir PDFs a `~/Documents/Baoba`.
 - F-002 movida para "Entregues"; `NOW.md` reescrito com os quatro projetos e as duas decisões
   pendentes (qual meta do `baoba` está ativa; se o `futebola` está em manutenção).
 - `projects/{baoba,futebola,laura}` deixaram de repetir contagens de `knowledge/`: os números

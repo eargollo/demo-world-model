@@ -24,4 +24,4 @@ Sobre este sistema:
 - [repositorio.md](repositorio.md) — estado do repositório publicado.
 - [rotina.md](rotina.md) — como o trabalho é organizado no dia a dia.
 
-Os temas abaixo são propostas até o dono confirmar; nenhum foi promovido.
+Os temas acima são propostas até o dono confirmar; nenhum foi promovido.

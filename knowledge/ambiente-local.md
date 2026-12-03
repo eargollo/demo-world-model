@@ -14,10 +14,12 @@ Status: **proposto** em 2026-12-03 — aguardando confirmação do dono.
 - **Fato** — O prefixo do Homebrew é `/opt/homebrew`. Fonte: `brew --prefix`, 2026-12-03.
 - **Fato** — Versões instaladas: Go 1.27.1, Node v26.8.1, Python 3.14.7, Docker 29.3.1.
   Fonte: `go version`, `node --version`, `python3 --version`, `docker --version`, 2026-12-03.
-- **Fato** — O volume raiz tem 460 GiB, com 120 GiB livres (13 GiB usados). Fonte: `df -h /`, 2026-12-03.
+- **Fato** — O contêiner do volume raiz tem 460 GiB, com 13 GiB usados e 118 GiB livres; os valores
+  de `df` não somam ao tamanho total. Fonte: `df -h /`, 2026-12-03.
 - **Fato** — `~/src` ocupa 18 GB e contém 42 repositórios git em até três níveis de profundidade,
-  incluindo os próprios forks e clones: `eargollo` (40), `get-bb`, `environment`, `hybridgroup`,
-  `WillFr`, `powerline`. Fonte: `du -sh`, `find ~/src -maxdepth 3 -name .git -type d`, 2026-12-03.
+  incluindo os próprios forks e clones: 34 dentro de `~/src/eargollo` e 8 de primeiro nível
+  (`WillFr`, `environment`, `get-bb`, `hybridgroup`, `learn-tailwind`, `powerline`, `smokeping`,
+  `tmp`). Fonte: `du -sh`, `find ~/src -maxdepth 3 -name .git -type d`, 2026-12-03.
 - **Fato** — Há um gitignore global em `~/.config/git/ignore` com `**/.claude/settings.local.json`
   e `**/.claude/.cc-writes/`. No repositório local, o `futebola` ignora `.claude/*` (exceto
   `.claude/skills/`); o `baoba` versiona `.claude/agents/`. Fonte: `cat ~/.config/git/ignore`,
@@ -28,7 +30,7 @@ Status: **proposto** em 2026-12-03 — aguardando confirmação do dono.
 - **Inferência** — Dá para rodar automação local (scripts Python/Node) sem instalar nada novo.
   Com base: os fatos sobre ferramentas e versões disponíveis.
 - **Inferência** — O disco livre é suficiente para builds e containers das duas stacks (Go e
-  Next.js), já que 120 GiB estão livres. Com base: o fato de espaço em disco.
+  Next.js), já que 118 GiB estão livres. Com base: o fato de espaço em disco.
 - **Inferência** — O trabalho acontece majoritariamente em repositórios git locais, com worktrees
   paralelos: 105 no `baoba` e 39 diretórios em `.worktrees/` no `futebola`. Com base: os fatos de
   `~/src` e [produtos.md](produtos.md#fatos).
